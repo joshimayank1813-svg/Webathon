@@ -1,0 +1,950 @@
+/* ================================
+   CONTACT SECTION
+================================ */
+body{
+    background-color: #111;
+}
+.contact-section {
+    position: relative;
+    padding: 120px 8%;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 15% 30%, rgba(125, 70, 255, 0.12), transparent 30%),
+        radial-gradient(circle at 85% 70%, rgba(190, 120, 255, 0.08), transparent 30%);
+    overflow: hidden;
+}
+
+/* Background glow */
+.contact-section::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    top: 10%;
+    left: -180px;
+    background: rgba(120, 70, 255, 0.12);
+    filter: blur(120px);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.contact-section::after {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    bottom: 0;
+    right: -150px;
+    background: rgba(180, 100, 255, 0.1);
+    filter: blur(120px);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+
+/* ================================
+   HEADING
+================================ */
+
+.contact-heading {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 60px;
+}
+
+.section-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 16px;
+
+    border: 1px solid rgba(170, 120, 255, 0.35);
+    border-radius: 50px;
+
+    background: rgba(120, 70, 255, 0.08);
+    color: #b99cff;
+
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    box-shadow:
+        0 0 20px rgba(130, 80, 255, 0.08);
+
+    backdrop-filter: blur(10px);
+}
+
+.contact-heading h1 {
+    margin-top: 22px;
+    margin-bottom: 0;
+
+    font-size: clamp(45px, 6vw, 85px);
+    line-height: 0.98;
+
+    font-weight: 700;
+    letter-spacing: -3px;
+
+    color: #ffffff;
+}
+
+.contact-heading h1 span {
+    background: linear-gradient(
+        90deg,
+        #a47cff,
+        #d7bfff,
+        #8f65ff
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+
+/* ================================
+   MAIN CONTAINER
+================================ */
+
+.contact-container {
+    position: relative;
+    z-index: 2;
+
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 30px;
+
+    max-width: 1250px;
+    margin: auto;
+}
+
+
+/* ================================
+   FORM CARD
+================================ */
+
+.contact-form-card {
+    position: relative;
+
+    padding: 40px;
+
+    border-radius: 24px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.07),
+            rgba(255, 255, 255, 0.025)
+        );
+
+    border: 1px solid rgba(255, 255, 255, 0.09);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.3);
+
+    transition: 0.4s ease;
+}
+
+.contact-form-card:hover {
+    border-color: rgba(160, 110, 255, 0.3);
+
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.35),
+        0 0 40px rgba(130, 70, 255, 0.08);
+}
+
+
+/* ================================
+   INPUTS
+================================ */
+
+.input-box {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.input-box input,
+.input-box textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 17px 18px;
+
+    border-radius: 12px;
+
+    border: 1px solid rgba(255, 255, 255, 0.09);
+
+    background: rgba(255, 255, 255, 0.035);
+
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+.input-box textarea {
+    resize: vertical;
+    min-height: 170px;
+}
+
+.input-box input::placeholder,
+.input-box textarea::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+
+/* Input focus */
+
+.input-box input:focus,
+.input-box textarea:focus {
+    border-color: rgba(166, 115, 255, 0.7);
+
+    background: rgba(120, 70, 255, 0.055);
+
+    box-shadow:
+        0 0 0 3px rgba(140, 90, 255, 0.08),
+        0 0 25px rgba(130, 70, 255, 0.08);
+}
+
+
+/* ================================
+   SEND BUTTON
+================================ */
+
+.send-btn {
+    position: relative;
+
+    width: 100%;
+    padding: 17px 22px;
+
+    margin-top: 5px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #7950f2,
+        #9c70ff
+    );
+
+    color: white;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 10px 30px rgba(120, 70, 255, 0.25);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.send-btn::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -120%;
+
+    width: 80%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.25),
+        transparent
+    );
+
+    transform: skewX(-20deg);
+
+    transition: 0.6s;
+}
+
+.send-btn:hover::before {
+    left: 140%;
+}
+
+.send-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 40px rgba(120, 70, 255, 0.35);
+}
+
+.send-btn:active {
+    transform: translateY(0);
+}
+
+
+/* ================================
+   RIGHT SIDE
+================================ */
+
+.contact-right {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+/* ================================
+   INFO CARD
+================================ */
+
+.info-card {
+    padding: 32px;
+
+    border-radius: 24px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.07),
+            rgba(255, 255, 255, 0.025)
+        );
+
+    border: 1px solid rgba(255, 255, 255, 0.09);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.25);
+
+    transition: 0.4s ease;
+}
+
+.info-card:hover {
+    border-color: rgba(160, 110, 255, 0.3);
+    transform: translateY(-3px);
+}
+
+.info-card h3 {
+    margin-top: 0;
+    margin-bottom: 28px;
+
+    color: #ffffff;
+
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+
+/* ================================
+   CONTACT ITEMS
+================================ */
+
+.info-item {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 20px;
+
+    color: rgba(255, 255, 255, 0.7);
+
+    font-size: 14px;
+}
+
+.info-item i {
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    color: #b18cff;
+
+    background: rgba(130, 80, 255, 0.09);
+
+    border: 1px solid rgba(160, 110, 255, 0.15);
+
+    transition: 0.3s ease;
+}
+
+.info-item:hover i {
+    color: white;
+
+    background: rgba(130, 80, 255, 0.2);
+
+    box-shadow:
+        0 0 20px rgba(130, 80, 255, 0.15);
+}
+
+.info-item span {
+    word-break: break-word;
+}
+
+
+/* ================================
+   HR
+================================ */
+
+.info-card hr {
+    border: none;
+
+    height: 1px;
+
+    margin: 28px 0;
+
+    background: rgba(255, 255, 255, 0.08);
+}
+
+
+/* ================================
+   SOCIAL ICONS
+================================ */
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons a {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    color: rgba(255, 255, 255, 0.65);
+
+    background: rgba(255, 255, 255, 0.04);
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    text-decoration: none;
+
+    transition:
+        transform 0.3s ease,
+        color 0.3s ease,
+        background 0.3s ease,
+        border 0.3s ease;
+}
+
+.social-icons a:hover {
+    transform: translateY(-5px);
+
+    color: white;
+
+    background: rgba(130, 80, 255, 0.18);
+
+    border-color: rgba(160, 110, 255, 0.5);
+
+    box-shadow:
+        0 8px 25px rgba(130, 80, 255, 0.15);
+}
+
+
+
+
+
+
+
+/* ================================
+   COUNTRY LABEL
+================================ */
+
+.country {
+    position: absolute;
+
+    bottom: 18px;
+    left: 20px;
+
+    padding: 7px 12px;
+
+    border-radius: 8px;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    color: rgba(255, 255, 255, 0.8);
+
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    backdrop-filter: blur(10px);
+
+    z-index: 5;
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+
+    .contact-section {
+        padding: 90px 6%;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-heading h1 {
+        font-size: clamp(45px, 10vw, 70px);
+    }
+
+    .contact-right {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .location-card {
+        min-height: 100%;
+    }
+
+    .map {
+        min-height: 100%;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .contact-section {
+        padding: 70px 20px;
+    }
+
+    .contact-heading {
+        margin-bottom: 40px;
+    }
+
+    .contact-heading h1 {
+        font-size: 45px;
+        letter-spacing: -2px;
+    }
+
+    .contact-form-card {
+        padding: 22px;
+        border-radius: 18px;
+    }
+
+    .info-card {
+        padding: 24px;
+        border-radius: 18px;
+    }
+
+    .contact-right {
+        display: flex;
+    }
+
+    .location-card {
+        min-height: 230px;
+    }
+
+    .map {
+        min-height: 230px;
+    }
+
+    .input-box textarea {
+        min-height: 140px;
+    }
+
+    .social-icons a {
+        width: 40px;
+        height: 40px;
+    }
+}
+/* =========================
+   LOCATION CARD
+========================= */
+
+/* ================================
+   ACTUAL MAP
+================================ */
+
+.location-card {
+    position: relative;
+
+    height: 300px;
+
+    overflow: hidden;
+
+    border-radius: 24px;
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    background: #111;
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.35);
+
+    transition: 0.4s ease;
+}
+
+.location-card:hover {
+    border-color: rgba(160, 110, 255, 0.45);
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.4),
+        0 0 35px rgba(130, 70, 255, 0.12);
+}
+
+
+/* MAP */
+
+.location-card iframe {
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    top: 0;
+    left: 0;
+
+    border: 0;
+
+    filter: grayscale(0.85) brightness(0.65) contrast(1.1);
+
+    transition: 0.5s ease;
+}
+
+
+/* Map becomes brighter on hover */
+
+.location-card:hover iframe {
+    filter: grayscale(0.3) brightness(0.8) contrast(1.05);
+}
+
+
+/* ================================
+   MAP INFORMATION
+================================ */
+
+.map-overlay {
+    position: absolute;
+
+    left: 18px;
+    right: 18px;
+    bottom: 18px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 13px 15px;
+
+    border-radius: 14px;
+
+    background: rgba(10, 10, 15, 0.82);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    z-index: 5;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Location icon */
+
+.map-location-icon {
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: rgba(135, 85, 255, 0.15);
+
+    border: 1px solid rgba(160, 110, 255, 0.3);
+
+    color: #a981ff;
+
+    font-size: 16px;
+}
+
+
+/* Text */
+
+.map-overlay div:last-child {
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+.map-overlay span {
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+    color: #a981ff;
+
+    font-weight: 600;
+}
+
+.map-overlay strong {
+    font-size: 12px;
+
+    color: #fff;
+
+    font-weight: 600;
+}
+
+.map-overlay small {
+    font-size: 10px;
+
+    color: rgba(255, 255, 255, 0.5);
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+    .location-card {
+        height: 260px;
+
+        border-radius: 18px;
+    }
+
+    .map-overlay {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+
+        padding: 11px 12px;
+    }
+
+    .map-location-icon {
+        width: 36px;
+        height: 36px;
+    }
+}
+.input-box select {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 17px 18px;
+
+    border-radius: 12px;
+
+    border: 1px solid rgba(255, 255, 255, 0.09);
+
+    background: rgba(255, 255, 255, 0.035);
+
+    color: rgba(255, 255, 255, 0.8);
+
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+
+    cursor: pointer;
+
+    appearance: none;
+
+    background-image:
+        linear-gradient(45deg, transparent 50%, #a981ff 50%),
+        linear-gradient(135deg, #a981ff 50%, transparent 50%);
+
+    background-position:
+        calc(100% - 20px) 50%,
+        calc(100% - 14px) 50%;
+
+    background-size:
+        6px 6px,
+        6px 6px;
+
+    background-repeat: no-repeat;
+
+    transition: 0.3s ease;
+}
+
+
+.input-box select:focus {
+    border-color: rgba(166, 115, 255, 0.7);
+
+    background-color: rgba(120, 70, 255, 0.06);
+
+    box-shadow:
+        0 0 0 3px rgba(140, 90, 255, 0.08),
+        0 0 25px rgba(130, 70, 255, 0.08);
+}
+
+
+.input-box select option {
+    background: #17131f;
+    color: white;
+}
+
+
+/* Hide team members initially */
+
+#teamMembersBox {
+    display: none;
+}
+
+/* =========================
+   LOCATION PIN
+========================= */
+
+.location-pin {
+    position: absolute;
+
+    top: 40%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: #ffffff;
+
+    background: linear-gradient(
+        135deg,
+        #8055f5,
+        #a978ff
+    );
+
+    border: 4px solid rgba(255,255,255,0.18);
+
+    box-shadow:
+        0 0 0 12px rgba(140,90,255,0.08),
+        0 0 35px rgba(140,90,255,0.45);
+
+    z-index: 5;
+
+    animation: locationPulse 2.5s infinite;
+}
+
+.location-pin i {
+    font-size: 20px;
+}
+
+
+/* Pulse */
+
+@keyframes locationPulse {
+
+    0% {
+        box-shadow:
+            0 0 0 0 rgba(140,90,255,0.35),
+            0 0 30px rgba(140,90,255,0.4);
+    }
+
+    70% {
+        box-shadow:
+            0 0 0 20px rgba(140,90,255,0),
+            0 0 35px rgba(140,90,255,0.35);
+    }
+
+    100% {
+        box-shadow:
+            0 0 0 0 rgba(140,90,255,0),
+            0 0 30px rgba(140,90,255,0.4);
+    }
+}
+
+
+/* =========================
+   LOCATION INFORMATION
+========================= */
+
+.location-info {
+    position: absolute;
+
+    left: 20px;
+    right: 20px;
+    bottom: 18px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+
+    padding: 14px 16px;
+
+    border-radius: 12px;
+
+    background: rgba(8, 8, 12, 0.72);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    z-index: 10;
+}
+
+.location-label {
+    color: #a98aff;
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+}
+
+.location-info strong {
+    color: #ffffff;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+.location-info > span:last-child {
+    color: rgba(255,255,255,0.5);
+
+    font-size: 11px;
+}

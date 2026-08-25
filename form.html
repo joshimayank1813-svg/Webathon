@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Event Registration</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="form.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <section class="contact-section" id="6">
+
+        <!-- Heading -->
+        <div class="contact-heading">
+
+            <span class="section-badge" id="contact">
+                · CONTACT
+            </span>
+
+            <h1>
+                Let's build something
+                <br>
+                <span>great.</span>
+            </h1>
+
+        </div>
+
+
+        <div class="contact-container" id="7">
+
+            <!-- LEFT -->
+            <div class="contact-form-card">
+
+                <form id="eventRegistrationForm">
+
+                    <!-- Student Name -->
+                    <div class="input-box">
+                        <input
+                            type="text"
+                            name="studentName"
+                            placeholder="Student Name"
+                            required>
+                    </div>
+
+
+                    <!-- Student ID -->
+                    <div class="input-box">
+                        <input
+                            type="text"
+                            name="studentId"
+                            placeholder="Student ID"
+                            required>
+                    </div>
+
+
+                    <!-- Course -->
+                    <div class="input-box">
+
+                        <select name="course" required>
+
+                            <option value="" disabled selected>
+                                Select Your Course
+                            </option>
+
+                            <option value="B.Tech">
+                                B.Tech
+                            </option>
+
+                            <option value="B.Tech AI & ML">
+                                B.Tech AI & ML
+                            </option>
+
+                            <option value="BCA">
+                                BCA
+                            </option>
+
+                            <option value="BCA AI/DS">
+                                BCA AI/DS
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Event -->
+                    <div class="input-box">
+
+                        <select
+                            name="event"
+                            id="eventSelect"
+                            required>
+
+                            <option value="" disabled selected>
+                                Select Event
+                            </option>
+
+                            <option value="Treasure Hunt">
+                                Treasure Hunt
+                            </option>
+
+                            <option value="Capture the Flag">
+                                Capture the Flag
+                            </option>
+
+                            <option value="Hackathon">
+                                Hackathon
+                            </option>
+
+                            <option value="Workshop">
+                                Workshop
+                            </option>
+
+                            <option value="E Sport">
+                                E Sport
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Team Members -->
+                    <div
+                        class="input-box"
+                        id="teamMembersBox">
+
+                        <select name="teamMembers" id="teamMembers">
+
+                            <option value="" disabled selected>
+                                Number of Team Members
+                            </option>
+
+                            <option value="1">
+                                1 Member
+                            </option>
+
+                            <option value="2">
+                                2 Members
+                            </option>
+
+                            <option value="3">
+                                3 Members
+                            </option>
+
+                            <option value="4">
+                                4 Members
+                            </option>
+
+                            <option value="5">
+                                5 Members
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="input-box">
+
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder="Email Address"
+                            required>
+
+                    </div>
+
+
+                    <!-- Phone -->
+                    <div class="input-box">
+
+                        <input
+                            type="tel"
+                            name="phone"
+                            placeholder="Phone Number"
+                            required>
+
+                    </div>
+
+
+                    <!-- Submit Button -->
+                    <button
+                        type="submit"
+                        class="send-btn">
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                        Register for Event
+
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- RIGHT -->
+            <div class="contact-right">
+
+                <!-- Contact Card -->
+                <div class="info-card">
+
+                    <h3>REACH ME AT</h3>
+
+
+                    <div class="info-item">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <span>
+                            joshimayank1813@gmail.com
+                        </span>
+
+                    </div>
+
+
+                    <div class="info-item">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <span>
+                            +91 9XXXXXXXXX
+                        </span>
+
+                    </div>
+
+
+                    <div class="info-item">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <span>
+                            Haldwani, Uttarakhand
+                        </span>
+
+                    </div>
+
+
+                    <hr>
+
+
+                    <!-- Social Icons -->
+                    <div class="social-icons">
+
+                        <a href="https://github.com/joshimayank1813-svg/desktop-tutorial"
+                           target="_blank">
+
+                            <i class="fa-brands fa-github"></i>
+
+                        </a>
+
+
+                        <a href="https://www.linkedin.com/feed/"
+                           target="_blank">
+
+                            <i class="fa-brands fa-linkedin-in"></i>
+
+                        </a>
+
+
+                        <a href="https://x.com/mayankjosh11813"
+                           target="_blank">
+
+                            <i class="fa-brands fa-x-twitter"></i>
+
+                        </a>
+
+
+                        <a href="https://www.instagram.com/mayankjoshiofficial.18/"
+                           target="_blank">
+
+                            <i class="fa-brands fa-instagram"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Map Card -->
+                <div class="location-card">
+
+                    <iframe
+                        src="https://www.google.com/maps?q=Graphic%20Era%20Hill%20University%20Haldwani&output=embed"
+                        loading="lazy"
+                        allowfullscreen
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+
+
+                    <div class="map-overlay">
+
+                        <div class="map-location-icon">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                MY LOCATION
+                            </span>
+
+                            <strong>
+                                Graphic Era Hill University
+                            </strong>
+
+                            <small>
+                                Haldwani, Uttarakhand, India
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

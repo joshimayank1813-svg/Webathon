@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nirvana — Graphic Era Hill University TechFest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="stars"></div>
+
+
+<div id="aurora" aria-hidden="true"></div>
+ 
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo"><span class="dot"></span>NIRVANA '26</a>
+    <nav class="links">
+      <a href="#overview">Overview</a>
+      <a href="#events">Events</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#register">Guide</a>
+    </nav>
+    <!-- <a href="#register" >Register</a> -->
+     <a href="form.html" target="_blank" class="nav-cta"> Register</a>
+    <button class="burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2> <p class="eyebrow"> <span>OCT 14–16, 2026</span>  · GRAPHIC ERA HILL UNIVERSITY</p></h2>
+   
+
+    <div class="hero-logo">
+      <img src="nirvana-logo.png" width="1000" height="500">
+    </div>
+
+    <!-- <h1 class="visually-hidden">Nirvana — Graphic Era Hill University TechFest</h1>
+    <p class="tagline">The Closest Orbit to What's Next</p>
+    <p class="subhead">Three days. Six orbits of events. <strong>One converging point for everything you've been building.</strong></p> -->
+
+    <div class="countdown" id="countdown">
+      <div class="unit"><span class="num" id="cd-days">--</span><span class="label">Days</span></div>
+      <span class="sep">:</span>
+      <div class="unit"><span class="num" id="cd-hours">--</span><span class="label">Hrs</span></div>
+      <span class="sep">:</span>
+      <div class="unit"><span class="num" id="cd-mins">--</span><span class="label">Min</span></div>
+      <span class="sep">:</span>
+      <div class="unit"><span class="num" id="cd-secs">--</span><span class="label">Sec</span></div>
+    </div>
+
+    <div class="cta-row">
+      <a href="#register" class="btn btn-solar">Register your crew →</a>
+      <a href="#events" class="btn btn-ghost">Explore events</a>
+    </div>
+  </section>
+
+
+<div class="carousel">
+
+        <div class="group">
+
+
+            <div class="card">
+                <img src="12.JPG" alt="Image 1">
+            </div>
+
+            <div class="card">
+                <img src="image 2.jpeg" alt="Image 2">
+            </div>
+
+            <div class="card">
+                <img src="image 3.jpeg" alt="Image 3">
+            </div>
+
+            <div class="card">
+                <img src="image 4.jpeg" alt="Image 4">
+            </div>
+
+            <div class="card">
+                <img src="image 5.jpeg" alt="Image 5">
+            </div>
+
+            <div class="card">
+                <img src="image 6.jpeg" alt="Image 6">
+            </div>
+
+
+            <div class="card">
+                <img src="12.JPG" alt="Image 1">
+            </div>
+
+            <div class="card">
+                <img src="image 2.jpeg" alt="Image 2">
+            </div>
+
+            <div class="card">
+                <img src="image 3.jpeg" alt="Image 3">
+            </div>
+
+            <div class="card">
+                <img src="image 4.jpeg" alt="Image 4">
+            </div>
+
+            <div class="card">
+                <img src="image 5.jpeg" alt="Image 5">
+            </div>
+
+            <div class="card">
+                <img src="image 6.jpeg" alt="Image 6">
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+  <!-- OVERVIEW -->
+  <!-- <section id="overview" class="section-pad">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">The identity</p>
+        <h2>Everything orbits something.<br>Here, it orbits you.</h2>
+        <p>Nirvana isn't organized into "tracks" — it's organized into orbits. Each one pulls a different kind of builder into its gravity, and for three days in March, they all pass through the same point in space.</p>
+      </div>
+
+      <p class="overview-copy reveal">Last year, <span class="hl solar">2,400</span> builders crossed our campus over one weekend, split across <span class="hl ion">6</span> orbits and <span class="hl nebula">40+</span> events, chasing a combined <span class="hl solar">₹18L</span> in prizes. This year's approach is closer, and the orbit is wider.</p>
+
+      <div class="orbit-grid reveal">
+        <div class="orbit-card">
+          <span class="tag c-core">Core</span>
+          <h3>AI &amp; Machine Learning</h3>
+          <p>Model-building sprints, applied ML challenges, and the strategy games only a trained system can win.</p>
+        </div>
+        <div class="orbit-card">
+          <span class="tag c-signal">Signal</span>
+          <h3>Web, Cloud &amp; Apps</h3>
+          <p>Full-stack sprints and live infrastructure challenges — ship something that survives real traffic.</p>
+        </div>
+        <div class="orbit-card">
+          <span class="tag c-circuit">Circuit</span>
+          <h3>Robotics, IoT &amp; Hardware</h3>
+          <p>Sensors, actuators, and machines that fight, sense, and build — bring a soldering iron.</p>
+        </div>
+        <div class="orbit-card">
+          <span class="tag c-vector">Vector</span>
+          <h3>Games, AR &amp; Interactive</h3>
+          <p>Jams, world-building, and reality-bending experiences across two days and one long night.</p>
+        </div>
+        <div class="orbit-card">
+          <span class="tag c-field">Field</span>
+          <h3>Design &amp; Product</h3>
+          <p>Redesign sprints and pitch competitions for people who think in flows before they think in code.</p>
+        </div>
+        <div class="orbit-card">
+          <span class="tag c-relay">Relay</span>
+          <h3>Workshops &amp; Open Track</h3>
+          <p>Drop-in sessions, mentor office hours, and talks that don't require a scoreboard to matter.</p>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- EVENTS -->
+  <section id="events" class="section-pad">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Event Arena</p>
+        <h2>Pick your opportunity, then pick your fight.</h2>
+        <p>Every event lists its own format up front — team size, duration, and level — so you know exactly what you're signing up for.</p>
+      </div>
+
+      <div class="filter-row reveal">
+        <button class="filter-btn active" data-filter="all">All events</button>
+        <button class="filter-btn" data-filter="core">Core</button>
+        <button class="filter-btn" data-filter="signal">Signal</button>
+        <!-- <button class="filter-btn" data-filter="circuit">Circuit</button>
+        <button class="filter-btn" data-filter="vector">Vector</button>
+        <button class="filter-btn" data-filter="field">Field</button> -->
+        <button class="filter-btn" data-filter="relay">Relay</button>
+      </div>
+
+      <div class="event-grid reveal" id="eventGrid">
+
+        <article class="event-card" data-track="relay">
+          <div class="top-row"><span class="track-pill">Relay · Flagship</span><span class="level">All levels</span></div>
+          <h3>HACKATHON</h3>
+          <p>A high-energy innovation challenge where participants turn ideas into impactful solutions. Build, code, collaborate, and compete against talented teams while solving real-world problems under time constraints.</p>
+          <div class="meta"><span>Team of 4</span><span>24 hrs</span></div>
+        </article>
+
+        <article class="event-card" data-track="core">
+          <div class="top-row"><span class="track-pill">Core</span><span class="level">Intermediate</span></div>
+          <h3>TREASURE HUNT</h3>
+          <p>A thrilling adventure combining logic, teamwork, observation, and problem-solving. Follow clues, overcome challenges, and race against other teams to uncover the ultimate treasure.</p>
+          <div class="meta"><span>Team of 3</span><span>6 hrs</span></div>
+        </article>
+
+        <article class="event-card" data-track="core">
+          <div class="top-row"><span class="track-pill">Core</span><span class="level">Beginner-friendly</span></div>
+          <h3>E SPORT</h3>
+          <p>Experience the ultimate competitive gaming
+arena where strategy, teamwork, reflexes, and
+skill come together. Compete against fellow
+gamers, climb the leaderboard, and battle for
+victory.</p>
+          <div class="meta"><span>Solo</span><span>3 hrs</span></div>
+        </article>
+
+        <article class="event-card" data-track="signal">
+          <div class="top-row"><span class="track-pill">Signal</span><span class="level">Intermediate</span></div>
+          <h3>CTF</h3>
+          <p>Put your cybersecurity skills to the test through
+a series of challenges covering cryptography,
+web security, forensics, reverse engineering,
+and more. Find the flags, crack the challenges,
+and prove your skills</p>
+          <div class="meta"><span>Team of 2</span><span>8 hrs</span></div>
+        </article>
+
+        <article class="event-card" data-track="signal">
+          <div class="top-row"><span class="track-pill">Signal</span><span class="level">Advanced</span></div>
+          <h3>WORKSHOP</h3>
+          <p>An interactive learning experience
+designed to bridge the gap between theory
+and practical skills. Learn from experts,
+explore emerging technologies, and gain
+hands-on experience through engaging
+activities..</p>
+          <div class="meta"><span>Team of 3</span><span>5 hrs</span></div>
+        </article>
+
+        <!-- <article class="event-card" data-track="circuit">
+          <div class="top-row"><span class="track-pill">Circuit</span><span class="level">All levels</span></div>
+          <h3>Bot Arena</h3>
+          <p>Build a combat-ready bot within a strict parts budget, then send it into the ring.</p>
+          <div class="meta"><span>Team of 4</span><span>Half-day</span></div>
+        </article>
+
+        <article class="event-card" data-track="circuit">
+          <div class="top-row"><span class="track-pill">Circuit</span><span class="level">Intermediate</span></div>
+          <h3>Sensor Forge</h3>
+          <p>Prototype an IoT solution to a problem statement pulled from a real campus or civic need.</p>
+          <div class="meta"><span>Team of 3</span><span>10 hrs</span></div>
+        </article>
+
+        <article class="event-card" data-track="vector">
+          <div class="top-row"><span class="track-pill">Vector · Flagship</span><span class="level">All levels</span></div>
+          <h3>Pixel Orbit</h3>
+          <p>A 48-hour game jam around a theme revealed at kickoff. Ship something playable by Sunday.</p>
+          <div class="meta"><span>Team of 4</span><span>48 hrs</span></div>
+        </article>
+
+        <article class="event-card" data-track="vector">
+          <div class="top-row"><span class="track-pill">Vector</span><span class="level">Intermediate</span></div>
+          <h3>Reality Bend</h3>
+          <p>Design a short AR or VR experience that has to land its idea in under three minutes.</p>
+          <div class="meta"><span>Team of 2</span><span>8 hrs</span></div>
+        </article>
+
+        <article class="event-card" data-track="field">
+          <div class="top-row"><span class="track-pill">Field</span><span class="level">Beginner-friendly</span></div>
+          <h3>Interface Zero</h3>
+          <p>Take a genuinely broken interface and redesign the flow — not just the visuals.</p>
+          <div class="meta"><span>Solo or pair</span><span>5 hrs</span></div>
+        </article>
+
+        <article class="event-card" data-track="field">
+          <div class="top-row"><span class="track-pill">Field · Finale</span><span class="level">All levels</span></div>
+          <h3>Pitch Nirvana</h3>
+          <p>Bring a product, working or not, and defend it in front of judges who've seen every excuse.</p>
+          <div class="meta"><span>Team of 4</span><span>1 day</span></div>
+        </article>
+
+        <article class="event-card" data-track="relay">
+          <div class="top-row"><span class="track-pill">Relay</span><span class="level">All levels</span></div>
+          <h3>Office Hours: The Stack</h3>
+          <p>Rolling mentor sessions and short talks across all three days. Drop in whenever you're stuck.</p>
+          <div class="meta"><span>Drop-in</span><span>Ongoing</span></div>
+        </article> -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" class="section-pad">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">The trajectory</p>
+        <h2>Two days, mapped out.</h2>
+        <p>This is a real sequence, so we're numbering it like one. Full room assignments go out with your pass.</p>
+      </div>
+
+      <div class="day-tabs reveal">
+        <button class="day-tab active" data-day="1">Day 1 · Fri</button>
+        <button class="day-tab" data-day="2">Day 2 · Sat</button>
+        <!--  -->
+      </div>
+
+      <div class="timeline active reveal" data-day="1">
+        <div class="t-row"><div class="t-time">09:00</div><div class="t-line"></div><div class="t-body"><h4>Opening Ceremony <span class="t-tag c-relay">MPH</span></h4><p>Ceremonial Inauguration</p></div></div>
+
+        <div class="t-row"><div class="t-time">10:00</div><div class="t-line"></div><div class="t-body"><h4>Hackathon<span class="t-tag c-relay">LAB 1</span></h4><p>Theme reveal for the 24-hour flagship hackathon. Clock starts at 10:20..</p></div></div>
+
+        <div class="t-row"><div class="t-time">13:00</div><div class="t-line"></div><div class="t-body"><h4>Treasure Hunt<span class="t-tag c-relay">Ground</span></h4><p>Connects the dots to claim the spots.</p></div></div>
+
+        <div class="t-row"><div class="t-time">15:00</div><div class="t-line"></div><div class="t-body"><h4>Lunch<span class="t-tag c-relay">Cafeteria</span></h4><p>Good food, good mood.</p></div></div>
+      </div>
+
+      <div class="timeline" data-day="2">
+        <div class="t-row"><div class="t-time">10:00</div><div class="t-line"></div><div class="t-body"><h4>E Sport<span class="t-tag c-core">LAB 2</span></h4><p>Both run in parallel across the east labs.</p></div></div>
+
+        <div class="t-row"><div class="t-time">11:30</div><div class="t-line"></div><div class="t-body"><h4>CTF<span class="t-tag c-circuit">LAB 5</span></h4><p>Hack hunt, capture win.</p></div></div>
+
+        <div class="t-row"><div class="t-time">13:00</div><div class="t-line"></div><div class="t-body"><h4>Workshop <span class="t-tag c-core">LT 1</span></h4><p>Learn Build and Innovate</p></div></div>
+
+       
+        <div class="t-row"><div class="t-time">15:00</div><div class="t-line"></div><div class="t-body"><h4>Nirvana social<span class="t-tag c-core">Ground</span></h4><p>Music, food trucks, and a very informal awards preview.</p></div></div>
+      </div>
+
+      <!--  -->
+    </div>
+  </section>
+
+  <!-- REGISTER -->
+  <section id="register" class="section-pad">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Registration</p>
+        <h2>Four steps. No detours.</h2>
+        <p>Registration closes March 7, 2027, or when a track fills — whichever comes first.</p>
+      </div>
+
+      <div class="steps reveal">
+        <div class="step"><span class="n">01</span><h4>Pick your opportunity</h4><p>Choose one or several tracks. Nothing locks you in until you submit an entry.</p></div>
+        <div class="step"><span class="n">02</span><h4>Assemble your crew</h4><p>Solo is fine for some events; most want a team of 2–4, campus or otherwise.</p></div>
+        <div class="step"><span class="n">03</span><h4>Submit your entry</h4><p>One form per event, five minutes each. Pay once for however many you join.</p></div>
+        <div class="step"><span class="n">04</span><h4>Get your transit pass</h4><p>Your badge, schedule, and room map arrive by email a week out.</p></div>
+      </div>
+
+
+   
+    
+
+      <!-- <div class="pricing reveal">
+        <div class="price-card">
+          <h3>Solo Explorer</h3>
+          <div class="amt">₹499<span> / person</span></div>
+          <ul>
+            <li>Single-day access</li>
+            <li>Entry to solo-format events</li>
+            <li>Workshop drop-ins</li>
+            <li>Digital badge</li>
+          </ul>
+          <a href="#" class="btn btn-ghost">Choose Explorer</a>
+        </div>
+        <div class="price-card featured">
+          <span class="badge">Most crews pick this</span>
+          <h3>Crew Pass</h3>
+          <div class="amt">₹1,499<span> / team of 4</span></div>
+          <ul>
+            <li>Full 3-day campus access</li>
+            <li>Entry to unlimited events</li>
+            <li>Reserved lab bench for your crew</li>
+            <li>Physical badge + swag pack</li>
+          </ul>
+          <a href="#" class="btn btn-solar">Choose Crew Pass</a>
+        </div>
+        <div class="price-card">
+          <h3>Campus Pass</h3>
+          <div class="amt">₹249<span> / day</span></div>
+          <ul>
+            <li>Day access, local students only</li>
+            <li>Workshop &amp; talk entry</li>
+            <li>Spectator access to finals</li>
+            <li>Digital badge</li>
+          </ul>
+          <a href="#" class="btn btn-ghost">Choose Campus Pass</a>
+        </div>
+      </div> -->
+
+      <div class="faq reveal">
+        <div class="faq-item">
+          <button class="faq-q">Do I need a full team before I register?<span class="plus">+</span></button>
+          <div class="faq-a"><p>No. You can register solo and find teammates at Ignition kickoff, or through the crew-matching channel we open two weeks before the fest.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can I switch orbits after registering?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Yes, up until the registration deadline. After that, you're locked into whichever events you've submitted entries for.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">What if I've never competed in a hackathon before?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Most tracks have at least one "beginner-friendly" event — start there. Office Hours mentors are around all three days for exactly this.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Is there a walk-in option on the day?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Campus Passes are available at the door if a day hasn't sold out, but Crew Passes and event entries must be booked in advance.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a href="#top" class="logo"><span class="dot"></span>NIRVANA</a>
+        <p style="color:var(--muted);font-size:13.5px;margin-top:14px;max-width:260px;">The annual technical fest of the Galaxy Institute of Technology.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h5>Fest</h5>
+          <a href="#overview">Overview</a>
+          <a href="#events">Events</a>
+          <a href="#schedule">Schedule</a>
+          <a href="#register">Register</a>
+        </div>
+        <div class="foot-col">
+          <h5>Contact</h5>
+          <p>hello@nirvanafest.in</p>
+          <p>+91 98xxx xxxxx</p>
+          <a href="#">Instagram</a>
+          <a href="#">Discord</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2027 Nirvana · Graphic Era Hill University</span>
+      <span>Closest approach: March 14, 2027</span>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
